@@ -7,7 +7,7 @@ I am currently pursuing a degree in **Internet Systems Technology** at IFB (Inst
 
 * 🏗️ **Architecture & Design:** Systems Analysis & Design (APS) and Object-Oriented Programming (PrOO).
 * 🗄️ **Data Management:** Database I (BD1) focusing on robust data modeling and queries.
-* 🌐 **Web Technologies:** Web Page Construction II (CP II).
+* 🌐 **Web Technologies:** Web Page Construction II (CPI II).
 * 🚀 **Practical Application:** Integrated Project II, developing real-world and collaborative software solutions.
 
 ### 🧠 Technical Focus & Featured Projects
